@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>meterline: bills that stay right when the data is late</title>
+<meta name="description" content="Usage-based billing that charges the right amount when events arrive late, twice or out of order. Break the data yourself and watch the bill.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect x='2' y='9' width='3' height='5' fill='%23f47230'/%3E%3Crect x='6.5' y='6' width='3' height='8' fill='%23257de0'/%3E%3Crect x='11' y='2' width='3' height='12' fill='%23257de0'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <p class="name">meterline</p>
+    <h1>The invoice went out. Then more usage arrived.</h1>
+    <p class="lead">When you charge for each API call, some calls get reported late and some get reported twice. meterline still charges every customer the right amount, and never edits an invoice it has sent.</p>
+  </header>
+  <section aria-labelledby="try">
+    <h2 id="try">Make the data worse</h2>
+    <p>One customer, three months, 9,000 simulated events. Calls cost $2 per thousand, then $1 after 200,000 in a month.</p>
+    <div class="sliders">
+      <label>Arrive up to 20 days late <output id="lateOut"></output><input type="range" id="late" min="0" max="50" value="12"></label>
+      <label>Arrive twice <output id="repeatOut"></output><input type="range" id="repeat" min="0" max="20" value="4"></label>
+    </div>
+    <p class="owed" id="owed" aria-live="polite"></p>
+    <div class="ways" id="ways"></div>
+    <h3>What meterline sends</h3>
+    <div class="invoices" id="invoices"></div>
+    <p class="note">This is the real engine, written in Java and compiled to JavaScript.</p>
+  </section>
+  <section aria-labelledby="how">
+    <h2 id="how">How it stays right</h2>
+    <p>Each time a month closes, it works out what <em>every</em> month should have cost, given all the usage known now. Then it charges the difference from what was already billed. Late usage gets the price and the tier of the month it happened in.</p>
+  </section>
+  <section aria-labelledby="proof">
+    <h2 id="proof">Does it hold up?</h2>
+    <ul>
+      <li><strong>Any order, same bill.</strong> 2,000 random histories with late events, corrections and a price change all add up to the exact cent.</li>
+      <li><strong>No double counting under pressure.</strong> Eight senders deliver the same 6,000 events at once while months close. Every event is billed once.</li>
+      <li><strong>Fast enough to be boring.</strong> About 72,000 events a second into Postgres on a laptop, with one in ten a repeat.</li>
+    </ul>
+  </section>
+  <section aria-labelledby="limits">
+    <h2 id="limits">What it leaves out</h2>
+    <ul>
+      <li><strong>It works out charges only.</strong> There are no payments, taxes, currencies, discounts or subscriptions.</li>
+      <li><strong>Months are in UTC,</strong> and every customer pays the same prices.</li>
+      <li><strong>There is no login.</strong> It has to sit behind a service that has one.</li>
+      <li><strong>It hasn't billed anyone real.</strong> The events here are simulated.</li>
+    </ul>
+    <p class="links"><a href="https://github.com/hruthik29/meterline">Code and method on GitHub</a></p>
+  </section>
+</main>
+<script src="app.js" type="module"></script>
+</body>
+</html>

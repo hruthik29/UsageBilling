@@ -1,0 +1,2 @@
+2026-12-12, Windows 11 laptop, 16 GB RAM, embedded Postgres
+1,000,000 deliveries, 900,000 new, 13.8 s, 72,208 a second; closing took 21 ms

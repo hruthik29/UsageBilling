@@ -1,0 +1,9 @@
+spring:
+  application.name: meterline
+  datasource:
+    url: ${DATABASE_URL:jdbc:postgresql://localhost:5432/meterline}
+    username: ${DATABASE_USER:meterline}
+    password: ${DATABASE_PASSWORD:meterline}
+  mvc.problemdetails.enabled: true
+server.port: ${PORT:8080}
+management.endpoints.web.exposure.include: health

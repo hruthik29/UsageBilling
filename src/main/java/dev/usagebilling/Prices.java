@@ -1,6 +1,6 @@
-package dev.meterline;
+package dev.usagebilling;
 
-import dev.meterline.engine.Price;
+import dev.usagebilling.engine.Price;
 import java.util.ArrayList;
 import java.util.List;
 import org.springframework.jdbc.core.JdbcTemplate;

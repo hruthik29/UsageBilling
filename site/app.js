@@ -1,4 +1,4 @@
-import { run } from "./engine/meterline.js";
+import { run } from "./engine/billing.js";
 
 const $ = (id) => document.getElementById(id);
 const el = (tag, props = {}, ...kids) => {
@@ -24,7 +24,7 @@ function draw() {
   $("ways").replaceChildren(
     way("Count events as they arrive", r.onArrival, r.owed),
     way("Drop repeats, and anything after the invoice", r.inTime, r.owed),
-    way("meterline", r.meterline, r.owed));
+    way("This engine", r.exact, r.owed));
   $("invoices").replaceChildren(...r.invoices.filter((i) => i.lines.length).map((i) =>
     el("div", { className: "invoice" }, el("h3", { textContent: `${month(i.month)} invoice` }),
       ...i.lines.map((l) => el("div", { className: l.month === i.month ? "" : "late" },

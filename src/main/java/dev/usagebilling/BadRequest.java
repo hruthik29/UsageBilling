@@ -1,4 +1,4 @@
-package dev.meterline;
+package dev.usagebilling;
 
 import org.springframework.http.HttpStatus;
 import org.springframework.web.server.ResponseStatusException;

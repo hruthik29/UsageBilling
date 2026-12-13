@@ -1,8 +1,8 @@
-package dev.meterline;
+package dev.usagebilling;
 
-import dev.meterline.engine.Invoicing;
-import dev.meterline.engine.Invoicing.Slot;
-import dev.meterline.engine.Price;
+import dev.usagebilling.engine.Invoicing;
+import dev.usagebilling.engine.Invoicing.Slot;
+import dev.usagebilling.engine.Price;
 import java.sql.PreparedStatement;
 import java.sql.SQLException;
 import java.time.Clock;

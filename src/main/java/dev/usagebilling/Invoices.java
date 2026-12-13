@@ -1,9 +1,9 @@
-package dev.meterline;
+package dev.usagebilling;
 
-import dev.meterline.engine.Invoicing;
-import dev.meterline.engine.Invoicing.Billed;
-import dev.meterline.engine.Invoicing.Line;
-import dev.meterline.engine.Invoicing.Slot;
+import dev.usagebilling.engine.Invoicing;
+import dev.usagebilling.engine.Invoicing.Billed;
+import dev.usagebilling.engine.Invoicing.Line;
+import dev.usagebilling.engine.Invoicing.Slot;
 import java.time.Clock;
 import java.util.HashMap;
 import java.util.List;

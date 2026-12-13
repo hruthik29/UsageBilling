@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>meterline: bills that stay right when the data is late</title>
+<title>Usage Billing: bills that stay right when the data is late</title>
 <meta name="description" content="Usage-based billing that charges the right amount when events arrive late, twice or out of order. Break the data yourself and watch the bill.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect x='2' y='9' width='3' height='5' fill='%23f47230'/%3E%3Crect x='6.5' y='6' width='3' height='8' fill='%23257de0'/%3E%3Crect x='11' y='2' width='3' height='12' fill='%23257de0'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
@@ -11,9 +11,9 @@
 <body>
 <main>
   <header>
-    <p class="name">meterline</p>
+    <p class="name">Usage Billing</p>
     <h1>The invoice went out. Then more usage arrived.</h1>
-    <p class="lead">When you charge for each API call, some calls get reported late and some get reported twice. meterline still charges every customer the right amount, and never edits an invoice it has sent.</p>
+    <p class="lead">When you charge for each API call, some calls get reported late and some get reported twice. This billing engine still charges every customer the right amount, and never edits an invoice it has sent.</p>
   </header>
   <section aria-labelledby="try">
     <h2 id="try">Make the data worse</h2>
@@ -24,7 +24,7 @@
     </div>
     <p class="owed" id="owed" aria-live="polite"></p>
     <div class="ways" id="ways"></div>
-    <h3>What meterline sends</h3>
+    <h3>What this engine sends</h3>
     <div class="invoices" id="invoices"></div>
     <p class="note">This is the real engine, written in Java and compiled to JavaScript.</p>
   </section>
@@ -48,7 +48,7 @@
       <li><strong>There is no login.</strong> It has to sit behind a service that has one.</li>
       <li><strong>It hasn't billed anyone real.</strong> The events here are simulated.</li>
     </ul>
-    <p class="links"><a href="https://github.com/hruthik29/meterline">Code and method on GitHub</a></p>
+    <p class="links"><a href="https://github.com/hruthik29/usage-billing">Code and method on GitHub</a></p>
   </section>
 </main>
 <script src="app.js" type="module"></script>

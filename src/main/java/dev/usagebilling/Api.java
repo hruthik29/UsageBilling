@@ -1,9 +1,9 @@
-package dev.meterline;
+package dev.usagebilling;
 
-import dev.meterline.Invoices.Invoice;
-import dev.meterline.Usage.Event;
-import dev.meterline.Usage.Receipt;
-import dev.meterline.engine.Price;
+import dev.usagebilling.Invoices.Invoice;
+import dev.usagebilling.Usage.Event;
+import dev.usagebilling.Usage.Receipt;
+import dev.usagebilling.engine.Price;
 import java.util.List;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.GetMapping;

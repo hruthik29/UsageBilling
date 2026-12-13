@@ -1,14 +1,14 @@
-package dev.meterline;
+package dev.usagebilling;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 
-import dev.meterline.engine.Invoicing;
-import dev.meterline.engine.Invoicing.Billed;
-import dev.meterline.engine.Invoicing.Line;
-import dev.meterline.engine.Invoicing.Slot;
-import dev.meterline.engine.Price;
-import dev.meterline.engine.Price.Tier;
+import dev.usagebilling.engine.Invoicing;
+import dev.usagebilling.engine.Invoicing.Billed;
+import dev.usagebilling.engine.Invoicing.Line;
+import dev.usagebilling.engine.Invoicing.Slot;
+import dev.usagebilling.engine.Price;
+import dev.usagebilling.engine.Price.Tier;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;

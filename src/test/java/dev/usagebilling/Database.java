@@ -1,4 +1,4 @@
-package dev.meterline;
+package dev.usagebilling;
 
 import com.zaxxer.hikari.HikariDataSource;
 import io.zonky.test.db.postgres.embedded.EmbeddedPostgres;

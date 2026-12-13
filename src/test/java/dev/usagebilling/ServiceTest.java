@@ -1,4 +1,4 @@
-package dev.meterline;
+package dev.usagebilling;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;
@@ -8,9 +8,9 @@ import static org.springframework.test.web.servlet.request.MockMvcRequestBuilder
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.jsonPath;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
 
-import dev.meterline.Usage.Event;
-import dev.meterline.engine.Price;
-import dev.meterline.engine.Price.Tier;
+import dev.usagebilling.Usage.Event;
+import dev.usagebilling.engine.Price;
+import dev.usagebilling.engine.Price.Tier;
 import java.time.Instant;
 import java.util.ArrayList;
 import java.util.Collections;

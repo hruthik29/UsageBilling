@@ -1,11 +1,11 @@
-package dev.meterline.web;
+package dev.usagebilling.web;
 
-import dev.meterline.engine.Invoicing;
-import dev.meterline.engine.Invoicing.Billed;
-import dev.meterline.engine.Invoicing.Line;
-import dev.meterline.engine.Invoicing.Slot;
-import dev.meterline.engine.Price;
-import dev.meterline.engine.Price.Tier;
+import dev.usagebilling.engine.Invoicing;
+import dev.usagebilling.engine.Invoicing.Billed;
+import dev.usagebilling.engine.Invoicing.Line;
+import dev.usagebilling.engine.Invoicing.Slot;
+import dev.usagebilling.engine.Price;
+import dev.usagebilling.engine.Price.Tier;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.HashSet;
@@ -76,7 +76,7 @@ public final class Demo {
             invoices.append(month == 0 ? "" : ",").append("{\"month\":\"").append(name).append("\",\"lines\":[").append(lines).append("]}");
         }
         return "{\"owed\":" + cost(truth) + ",\"onArrival\":" + cost(onArrival) + ",\"inTime\":" + cost(inTime)
-                + ",\"meterline\":" + total + ",\"events\":" + PER_MONTH * MONTHS + ",\"deliveries\":" + arrivals.size()
+                + ",\"exact\":" + total + ",\"events\":" + PER_MONTH * MONTHS + ",\"deliveries\":" + arrivals.size()
                 + ",\"invoices\":[" + invoices + "]}";
     }
 

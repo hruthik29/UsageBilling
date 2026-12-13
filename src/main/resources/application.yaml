@@ -1,9 +1,9 @@
 spring:
-  application.name: meterline
+  application.name: usage-billing
   datasource:
-    url: ${DATABASE_URL:jdbc:postgresql://localhost:5432/meterline}
-    username: ${DATABASE_USER:meterline}
-    password: ${DATABASE_PASSWORD:meterline}
+    url: ${DATABASE_URL:jdbc:postgresql://localhost:5432/billing}
+    username: ${DATABASE_USER:billing}
+    password: ${DATABASE_PASSWORD:billing}
   mvc.problemdetails.enabled: true
 server.port: ${PORT:8080}
 management.endpoints.web.exposure.include: health

@@ -1,8 +1,8 @@
-package dev.meterline;
+package dev.usagebilling;
 
-import dev.meterline.Usage.Event;
-import dev.meterline.engine.Price;
-import dev.meterline.engine.Price.Tier;
+import dev.usagebilling.Usage.Event;
+import dev.usagebilling.engine.Price;
+import dev.usagebilling.engine.Price.Tier;
 import java.time.Instant;
 import java.util.ArrayList;
 import java.util.List;

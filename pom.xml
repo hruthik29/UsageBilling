@@ -7,8 +7,8 @@
     <version>4.2.0</version>
     <relativePath/>
   </parent>
-  <groupId>dev.meterline</groupId>
-  <artifactId>meterline</artifactId>
+  <groupId>dev.usagebilling</groupId>
+  <artifactId>usage-billing</artifactId>
   <version>0.1.0</version>
   <description>Usage-based billing that stays right when events arrive late, twice or out of order</description>
   <properties>
@@ -90,10 +90,10 @@
                 <phase>process-classes</phase>
                 <goals><goal>compile</goal></goals>
                 <configuration>
-                  <mainClass>dev.meterline.web.Demo</mainClass>
+                  <mainClass>dev.usagebilling.web.Demo</mainClass>
                   <jsModuleType>ES2015</jsModuleType>
                   <targetDirectory>${project.basedir}/site/engine</targetDirectory>
-                  <targetFileName>meterline.js</targetFileName>
+                  <targetFileName>billing.js</targetFileName>
                   <optimizationLevel>ADVANCED</optimizationLevel>
                 </configuration>
               </execution>

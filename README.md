@@ -1,6 +1,6 @@
-# usage-billing
+# Usage Billing
 
-[![ci](https://github.com/hruthik29/usage-billing/actions/workflows/ci.yml/badge.svg)](https://github.com/hruthik29/usage-billing/actions/workflows/ci.yml)
+[![ci](https://github.com/hruthik29/UsageBilling/actions/workflows/ci.yml/badge.svg)](https://github.com/hruthik29/UsageBilling/actions/workflows/ci.yml)
 
 Usage-based billing that stays right when events arrive late, twice or out of order.
 
@@ -8,7 +8,7 @@ If you charge for each API call, some calls will be reported after the invoice w
 will be reported twice. Counting what arrives overcharges. Dropping what is late loses money.
 This service charges the exact amount and never edits an invoice it has sent.
 
-**[Break the data and watch the bill](https://hruthik29.github.io/usage-billing/)**
+**[Break the data and watch the bill](https://hruthik29.github.io/UsageBilling/)**
 
 ![Three ways to bill the same messy data](docs/screenshot.png)
 
